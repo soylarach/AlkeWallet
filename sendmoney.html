@@ -14,21 +14,17 @@
   <div class="container">
     <h2 class="mb-4">Enviar Dinero</h2>
 
-    <!-- Mensaje de confirmación -->
     <div id="alertContainer"></div>
 
-    <!-- Búsqueda -->
     <div class="form-group">
       <label for="searchContact">Buscar en la agenda de transferencias:</label>
       <input type="text" class="form-control" id="searchContact" placeholder="Nombre o alias…">
     </div>
 
-    <!-- Botón mostrar formulario -->
     <button id="btnMostrarFormulario" class="btn btn-outline-primary mb-4">
       + Agregar nuevo contacto
     </button>
 
-    <!-- Formulario nuevo contacto (oculto por defecto) -->
     <div id="newContactForm" class="card card-body mb-4">
       <h5 class="mb-3">Nuevo contacto</h5>
       <div class="form-group">
@@ -57,7 +53,6 @@
       </div>
     </div>
 
-    <!-- Lista de contactos -->
     <h5>Contactos</h5>
     <ul id="contactList" class="list-group mb-3">
       <li class="list-group-item" data-name="John Doe" data-alias="john.doe">
@@ -76,7 +71,7 @@
       </li>
     </ul>
 
-    <!-- Botón Enviar dinero (oculto hasta seleccionar contacto) -->
+
     <button id="btnEnviarDinero" class="btn btn-primary btn-block mb-3">
       Enviar dinero
     </button>

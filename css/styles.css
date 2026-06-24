@@ -49,7 +49,7 @@
   --font-medium:   500;
   --font-semibold: 600;
   --font-bold:     700;
-  --font-black:    900;    /* para display tipo "Founders Room" */
+  --font-black:    900;    
 
   --leading-tight:  1.1;
   --leading-normal: 1.5;
@@ -58,7 +58,7 @@
   --tracking-tight:  -0.03em;
   --tracking-normal:  0em;
   --tracking-wide:    0.08em;
-  --tracking-wider:   0.15em;  /* para labels en mayúsculas */
+  --tracking-wider:   0.15em;  
 
   --space-xs:   4px;
   --space-sm:   8px;
@@ -79,8 +79,8 @@
   --border-width-thick: 2px;
 
   .btn {
-  margin-bottom: 12px;   /* ajusta el número a gusto */
-  margin-right: 8px;     /* separación entre botones si están en fila */
+  margin-bottom: 12px;   
+  margin-right: 8px;     
 }
 
 
@@ -423,21 +423,21 @@ label {
 }
 
 .balance-amount {
-  font-size: 3rem;        /* tamaño del número — más grande a gusto */
+  font-size: 3rem;        
   font-weight: 700;
-  color: #3f22ec;         /* color de marca */
+  color: #3f22ec;        
   margin-top: 8px;
-  margin-bottom: 32px;    /* margen abajo para separar de los botones */
+  margin-bottom: 32px;    
   letter-spacing: -1px;
 }
 .btn-back {
   display: block;
   width: fit-content;
-  margin: 24px auto;        /* centra el botón horizontalmente */
+  margin: 24px auto;        
   padding: 10px 24px;
-  background-color: transparent;   /* relleno transparente */
-  border: 2px solid white;         /* borde blanco */
-  color: white;                    /* letras blancas */
+  background-color: transparent;   
+  border: 2px solid white;         
+  color: white;                   
   border-radius: 8px;
   font-size: 0.90rem;
   font-weight: 600;
@@ -447,8 +447,8 @@ label {
 }
 
 .btn-back:hover {
-  background-color: white;    /* relleno blanco al hacer hover */
-  color: #3f22ec;             /* letras del color de marca */
+  background-color: white;    
+  color: #3f22ec;             
   text-decoration: none;
 }
 #newContactForm {
@@ -456,5 +456,5 @@ label {
 }
 
 #loginForm button[type="submit"] {
-  margin-top: 20px;    /* ← ajusta el número a gusto */
+  margin-top: 20px;    
 }
