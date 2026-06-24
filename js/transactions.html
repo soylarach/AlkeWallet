@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wallet – Últimos Movimientos</title>
+  <link rel="stylesheet" href="css/styles.css">
+
+</head>
+
+<body>
+    <div id="navbar"></div>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script>
+    $('#navbar').load('navbar.html');
+  </script>
+  <div class="container" style="max-width:480px; margin:0 auto;">
+    <div class="page-header">
+      <div>
+        <h2>Últimos Movimientos</h2>
+        <small>Historial de tu cuenta ALKE WALLET</small>
+      </div>
+    </div>
+
+    <!-- Balance total -->
+    <div class="balance-card">
+      <div class="label">Balance actual</div>
+      <div class="amount" id="totalBalance">$0.00</div>
+    </div>
+
+    <!-- Filtros -->
+    <div class="filter-bar">
+      <button class="filter-btn active" data-filter="all">Todos</button>
+      <button class="filter-btn" data-filter="income">Ingresos</button>
+      <button class="filter-btn" data-filter="expense">Egresos</button>
+      <button class="filter-btn" data-filter="neutral">Transferencias</button>
+    </div>
+
+    <!-- Búsqueda -->
+    <div class="search-wrap">
+      <span class="search-icon">🔍</span>
+      <input type="text" id="searchTx" placeholder="Buscar movimiento…">
+    </div>
+
+    <!-- Lista de transacciones -->
+    <ul id="txList"></ul>
+    <div id="emptyState">
+      <div class="empty-icon">🔎</div>
+      <p>No se encontraron movimientos.</p>
+    </div>
+
+    <!-- Volver -->
+    <a href="menu.html" class="btn-back">
+      ← Volver al Menú Principal
+    </a>
+
+  </div>
+ <!-- jQuery primero -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <!-- Bootstrap JS -->
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/js/bootstrap.bundle.min.js"></script>
+  <!-- Tu JS siempre al final -->
+  <script src="js/transactions.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Capa_2" data-name="Capa 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1019.84 152.07">
+  <defs>
+    <style>
+      .cls-1 {
+        font-family: Inter-ExtraBold, Inter;
+        font-variation-settings: 'opsz' 14, 'wght' 800;
+        font-weight: 700;
+      }
+
+      .cls-1, .cls-2 {
+        font-size: 127.1px;
+      }
+
+      .cls-1, .cls-2, .cls-3 {
+        fill: #fff;
+      }
+
+      .cls-2 {
+        font-family: InterItalic-ExtraLightItalic, Inter;
+        font-style: italic;
+        font-variation-settings: 'opsz' 14, 'wght' 200;
+        font-weight: 200;
+      }
+
+      .cls-4 {
+        letter-spacing: -.06em;
+      }
+    </style>
+  </defs>
+  <g id="Capa_1-2" data-name="Capa 1">
+    <g>
+      <path class="cls-3" d="M478.8,50.72l9.9-.43c1.72-.43,3.45-2.15,3.45-4.31v-12.06h-106.8c-2.15,0-3.88-1.72-3.88-3.45,0-2.15,1.72-3.88,3.88-3.88h19.81l13.78-6.46h-39.62c-2.58,0-4.74,2.15-4.74,4.74v91.3c0,2.58,2.15,4.74,4.74,4.74h108.09c2.58,0,4.74-2.15,4.74-4.74v-21.1c0-2.58-2.15-4.74-4.74-4.74h-14.64c-6.46,0-11.63-5.17-11.63-12.06v-15.93c0-10.77,9.04-11.63,17.66-11.63ZM421.96,26.61h47.37l-9.04-18.09-38.33,18.09ZM477.51,26.61h14.64v-1.72c0-2.58-2.15-4.74-4.74-4.74h-13.35l3.45,6.46ZM470.62,12.83h16.8c6.46,0,11.63,5.6,11.63,12.06v21.1c0,1.72,0,3.01-.86,4.74h2.58c6.46,0,12.06,5.17,12.06,11.63v15.93c0,6.46-5.6,12.06-12.06,12.06h-2.58c.86,1.29.86,3.01.86,4.74v21.1c0,6.46-5.17,11.63-11.63,11.63h-108.09c-6.46,0-12.06-5.17-12.06-11.63V24.88c0-6.46,5.6-12.06,12.06-12.06h54.69L460.71.34c1.72-.86,3.88,0,4.74,1.72l5.17,10.77ZM500.76,58.04h-27.99c-2.58,0-4.31,1.72-4.31,4.31v15.93c0,2.58,1.72,4.74,4.31,4.74h27.99c2.58,0,4.74-2.15,4.74-4.74v-15.93c0-2.58-2.15-4.31-4.74-4.31Z"/>
+      <circle class="cls-3" cx="481.39" cy="70.53" r="5.6"/>
+    </g>
+    <text class="cls-1" transform="translate(0 110.11)"><tspan x="0" y="0">ALKE</tspan></text>
+    <text class="cls-2" transform="translate(523.09 111.11)"><tspan class="cls-4" x="0" y="0">W</tspan><tspan x="113.26" y="0">ALLET</tspan></text>
+  </g>
+</svg>

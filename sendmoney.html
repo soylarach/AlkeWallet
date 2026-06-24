@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wallet – Enviar Dinero</title>
+  <link rel="stylesheet" href="css/styles.css">
+
+</head>
+
+<body>
+  <div id="navbar"></div>
+  <div class="container">
+    <h2 class="mb-4">Enviar Dinero</h2>
+
+    <!-- Mensaje de confirmación -->
+    <div id="alertContainer"></div>
+
+    <!-- Búsqueda -->
+    <div class="form-group">
+      <label for="searchContact">Buscar en la agenda de transferencias:</label>
+      <input type="text" class="form-control" id="searchContact" placeholder="Nombre o alias…">
+    </div>
+
+    <!-- Botón mostrar formulario -->
+    <button id="btnMostrarFormulario" class="btn btn-outline-primary mb-4">
+      + Agregar nuevo contacto
+    </button>
+
+    <!-- Formulario nuevo contacto (oculto por defecto) -->
+    <div id="newContactForm" class="card card-body mb-4">
+      <h5 class="mb-3">Nuevo contacto</h5>
+      <div class="form-group">
+        <label for="newName">Nombre <span class="text-danger">*</span></label>
+        <input type="text" class="form-control" id="newName" placeholder="Ej: Juan Pérez">
+        <div class="invalid-feedback">El nombre es obligatorio.</div>
+      </div>
+      <div class="form-group">
+        <label for="newCBU">CBU <span class="text-danger">*</span></label>
+        <input type="text" class="form-control" id="newCBU" placeholder="22 dígitos numéricos">
+        <div class="invalid-feedback">El CBU debe tener exactamente 22 dígitos numéricos.</div>
+      </div>
+      <div class="form-group">
+        <label for="newAlias">Alias <span class="text-danger">*</span></label>
+        <input type="text" class="form-control" id="newAlias" placeholder="Ej: juan.perez">
+        <div class="invalid-feedback">El alias es obligatorio.</div>
+      </div>
+      <div class="form-group">
+        <label for="newBanco">Banco <span class="text-danger">*</span></label>
+        <input type="text" class="form-control" id="newBanco" placeholder="Ej: Banco Nación">
+        <div class="invalid-feedback">El banco es obligatorio.</div>
+      </div>
+      <div class="d-flex">
+        <button id="btnGuardarContacto" class="btn btn-success mr-2">Guardar contacto</button>
+        <button id="btnCancelar" class="btn btn-secondary">Cancelar</button>
+      </div>
+    </div>
+
+    <!-- Lista de contactos -->
+    <h5>Contactos</h5>
+    <ul id="contactList" class="list-group mb-3">
+      <li class="list-group-item" data-name="John Doe" data-alias="john.doe">
+        <div class="contact-info">
+          <strong class="contact-name">John Doe</strong><br>
+          <small class="contact-details text-muted">CBU: 1234567890123456789012 · Alias: john.doe · Banco: ABC
+            Bank</small>
+        </div>
+      </li>
+      <li class="list-group-item" data-name="Jane Smith" data-alias="jane.smith">
+        <div class="contact-info">
+          <strong class="contact-name">Jane Smith</strong><br>
+          <small class="contact-details text-muted">CBU: 9876543210987654321098 · Alias: jane.smith · Banco: XYZ
+            Bank</small>
+        </div>
+      </li>
+    </ul>
+
+    <!-- Botón Enviar dinero (oculto hasta seleccionar contacto) -->
+    <button id="btnEnviarDinero" class="btn btn-primary btn-block mb-3">
+      Enviar dinero
+    </button>
+
+    <a href="menu.html" class="btn-back">← Volver al Menú Principal</a>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/js/bootstrap.bundle.min.js"></script>
+  <script src="js/sendmoney.js"></script>
+  
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script>
+  $('#navbar').load('navbar.html');
+</script>
+
+    <div id="footer"></div>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script>
+    $('#navbar').load('navbar.html');
+    $('#footer').load('footer.html');   <!-- ← agrega esta línea -->
+  </script>
+</body>
+
+</html>

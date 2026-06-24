@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Wallet - Depositar</title>
+  </style>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+  <div id="navbar"></div>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script>
+    $('#navbar').load('navbar.html');
+  </script>
+  <div class="container" style="max-width:480px; margin:0 auto;"></div> 
+    <h2>Depositar</h2>
+    <form>
+      <div class="form-group">
+        <label for="depositAmount">Monto a depositar:</label>
+        <input type="number" class="form-control" id="depositAmount" placeholder="Enter amount">
+      </div>
+      <button type="submit" class="btn btn-primary">Realizar depósito</button>
+    </form>
+        <a href="menu.html" class="btn-back">← Volver al Menú Principal</a>
+  </div>
+   
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/js/bootstrap.bundle.min.js"></script>
+  <script src="js/deposit.js"></script>
+  
+  <div id="footer"></div>
+
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script>
+    $('#navbar').load('navbar.html');
+    $('#footer').load('footer.html');
+  </script>
+
+</body>
+
+</html>
